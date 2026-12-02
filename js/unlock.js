@@ -51,7 +51,7 @@
   function showLocked(msg) {
     bar.innerHTML =
       '<form class="unlock-form"><span class="unlock-label">🔒 Confirmation numbers &amp; private details are locked</span>' +
-      '<input type="password" class="unlock-input" placeholder="Passphrase" autocomplete="current-password" aria-label="Passphrase">' +
+      '<input type="password" class="unlock-input" placeholder="6-digit PIN" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="off" aria-label="6-digit PIN">' +
       '<button type="submit" class="unlock-btn">Unlock</button>' +
       '<span class="unlock-msg" role="status">' + (msg || '') + '</span></form>';
     bar.querySelector('form').addEventListener('submit', async function (e) {
@@ -65,7 +65,7 @@
         save(raw);
         showUnlocked();
       } catch (err) {
-        showLocked('Wrong passphrase — try again');
+        showLocked('Wrong PIN — try again');
       }
     });
   }

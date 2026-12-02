@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const ITER = 600000;
+const ITER = 2000000;
 const pass = process.env.TRIP_PASSPHRASE ||
   execFileSync('security', ['find-generic-password', '-s', 'nadler-trip-site', '-w'], { encoding: 'utf8' }).trim();
 if (!pass) throw new Error('No passphrase found');
