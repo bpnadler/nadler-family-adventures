@@ -96,12 +96,12 @@
               <div class="room">
                 <span class="room-name">👤 Parents</span>
                 <p class="room-type">King Suite</p>
-                <p class="room-conf"><strong>Conf.</strong> [redacted]</p>
+                <p class="room-conf"><strong>Conf.</strong> <span data-secret="zrh_parents">🔒</span></p>
               </div>
               <div class="room">
                 <span class="room-name">👥 Teens</span>
                 <p class="room-type">Two Twin Beds</p>
-                <p class="room-conf"><strong>Conf.</strong> [redacted]</p>
+                <p class="room-conf"><strong>Conf.</strong> <span data-secret="zrh_teens">🔒</span></p>
               </div>
             </div>
           </div>
@@ -131,12 +131,12 @@
               <div class="room">
                 <span class="room-name">👤 Parents</span>
                 <p class="room-type">Jungfrau Spa Superior</p>
-                <p class="room-conf"><strong>Conf.</strong> [redacted] · CHF 987</p>
+                <p class="room-conf"><strong>Conf.</strong> <span data-secret="lbr_parents">🔒</span> · CHF 987</p>
               </div>
               <div class="room">
                 <span class="room-name">👥 Teens</span>
                 <p class="room-type">Valley View · Superior · H100</p>
-                <p class="room-conf"><strong>Conf.</strong> [redacted] · CHF 1,002</p>
+                <p class="room-conf"><strong>Conf.</strong> <span data-secret="lbr_teens">🔒</span> · CHF 1,002</p>
               </div>
             </div>
           </div>
@@ -159,6 +159,7 @@
               <li><strong>Down</strong>13:15 Jungfraujoch → Eigergletscher (reserved seats) · 13:50 Eiger Express → Grindelwald Terminal · 14:21 → Zweilütschinen · 14:47 → Lauterbrunnen</li>
               <li><strong>Seats</strong>Be at the platform 10 min before departure or the seats are released · follow the blue «with seat reservation» signs</li>
               <li><strong>⚠️ Bring</strong>Half Fare Cards + the Swiss Family Card — these are Half Fare tickets, only valid with the cards shown</li>
+              <li><strong>Booking no.</strong><span data-secret="jfj_booking">🔒</span></li>
               <li><strong>Tickets</strong>4 QR tickets (PDF + Apple Wallet) in the jungfrau.ch confirmation email · 2nd class</li>
               <li><strong>Total</strong>CHF 361 for 4 (incl. CHF 40 seat reservations)</li>
               <li><strong>Changes</strong>Refund or rebook online in the jungfrau.ch customer center, per their deadlines</li>
@@ -173,20 +174,20 @@
             <div class="booking-heading">
               <p class="booking-eyebrow">Bellagio · 3 nights · Apr 30 – May 3</p>
               <h3 class="booking-title">Splendor Luxury Penthouse</h3>
-              <p class="booking-subtitle">Airbnb · Entire home · Hosted by [host]</p>
+              <p class="booking-subtitle">Airbnb · Entire home · Hosted by <span data-secret="airbnb_host">🔒</span></p>
             </div>
             <span class="status-badge confirmed">Confirmed</span>
           </div>
           <div class="booking-body">
             <ul class="booking-details">
-              <li><strong>Address</strong>[redacted]</li>
-              <li><strong>Host</strong>[host] · <a href="tel:[redacted]">[redacted]</a></li>
+              <li><strong>Address</strong><span data-secret="airbnb_address">🔒</span></li>
+              <li><strong>Host</strong><span data-secret="airbnb_host">🔒</span> · <span data-secret="airbnb_phone" data-secret-tel>🔒</span></li>
               <li><strong>Check-in</strong>Fri Apr 30, after 3:00 PM</li>
               <li><strong>Checkout</strong>Mon May 3, by 10:00 AM</li>
               <li><strong>Guests</strong>4 adults</li>
               <li><strong>Total</strong>$3,557.22 CAD</li>
               <li><strong>Cancellation</strong>Free until 3 PM Apr 29</li>
-              <li><strong>Airbnb Ref</strong>[redacted]</li>
+              <li><strong>Airbnb Ref</strong><span data-secret="airbnb_ref">🔒</span></li>
             </ul>
           </div>
         </article>
@@ -215,12 +216,12 @@
               <div class="room">
                 <span class="room-name">👤 Parents · ✨ The WOW</span>
                 <p class="room-type">WOW Terrace Suite · King · Duomo view · Rooftop Terrace</p>
-                <p class="room-conf"><strong>Conf.</strong> [redacted] · 1,978 EUR</p>
+                <p class="room-conf"><strong>Conf.</strong> <span data-secret="mil_parents">🔒</span> · 1,978 EUR</p>
               </div>
               <div class="room">
                 <span class="room-name">👥 Teens</span>
                 <p class="room-type">Superior Twin · 2 Twin Beds</p>
-                <p class="room-conf"><strong>Conf.</strong> [redacted] · 1,238 EUR</p>
+                <p class="room-conf"><strong>Conf.</strong> <span data-secret="mil_teens">🔒</span> · 1,238 EUR</p>
               </div>
             </div>
           </div>
@@ -386,5 +387,7 @@
   </footer>
 
   <script src="js/main.js"></script>
+  <script src="js/secrets.enc.js"></script>
+  <script src="js/unlock.js"></script>
 </body>
 </html>
